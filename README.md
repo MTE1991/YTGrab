@@ -57,12 +57,6 @@ Double-click a row to open the saved folder.
 | --- | --- |
 | ![history green](docs/screenshots/history-green.png) | ![history amber](docs/screenshots/history-amber.png) |
 
-### Settings
-
-The settings page looks like a config file, `/etc/ytgrab.conf`.
-
-![settings green](docs/screenshots/settings-green.png)
-
 ### About
 
 The about page looks like a `man` page and has an ASCII banner.
