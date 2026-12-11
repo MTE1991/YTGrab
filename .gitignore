@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# local environment
+.venv/
+.venv*/
+env/
+venv/
+
+# app profile (created at runtime with YTGRAB_HOME or ~/.ytgrab)
+.ytgrab/
+
+# editor / desktop app internals
+.freebuff/
+.cloud-attachments/
+.DS_Store
+*.swp
